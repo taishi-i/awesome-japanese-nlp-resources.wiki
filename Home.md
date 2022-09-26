@@ -9,3 +9,5 @@
 - [松本研究室で開発した自然言語処理ツールの一覧です．](https://cl.naist.jp/?%B8%F8%B3%AB%A5%C4%A1%BC%A5%EB)
 - [研究に使えるデータセットです．](http://web.wakayama-u.ac.jp/~kazama/lab/datasets.html)
 - [日本語単語類似度・関連度データセット JWSAN](http://www.utm.inf.uec.ac.jp/JWSAN/)
+- [Hugging Face Models language=ja](https://huggingface.co/models?language=ja)
+- [Hugging Face Datasets language=ja](https://huggingface.co/datasets?language=language:ja&sort=downloads)
