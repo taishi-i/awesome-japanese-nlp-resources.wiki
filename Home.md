@@ -11,3 +11,4 @@
 - [日本語単語類似度・関連度データセット JWSAN](http://www.utm.inf.uec.ac.jp/JWSAN/)
 - [Hugging Face Models language=ja](https://huggingface.co/models?language=ja)
 - [Hugging Face Datasets language=ja](https://huggingface.co/datasets?language=language:ja&sort=downloads)
+- [huggingface datasetsで使える日本語データセットのまとめ](https://tech.yellowback.net/posts/datasets-japanese)
