@@ -1,7 +1,7 @@
 ## 開発者に選ばれるライブラリの分析
 - 日本語言語処理に特化した Python ライブラリを収集（81件）
-    - 2022年10月2日 時点の情報を収集 
     - PyPI package のダウンロード数とGitHub のスター数の集計結果 
+        - 2022年10月2日時点の情報を収集 
         - [20221002-downloads-japanese_nlp_python_libraries.csv](https://github.com/taishi-i/awesome-japanese-nlp-resources/files/9764855/20221002-downloads-japanese_nlp_python_libraries.csv)
 
 ![Untitled presentation](https://user-images.githubusercontent.com/12726223/195354640-f929b1af-d698-4752-aa1e-fe58f07680a7.png)
