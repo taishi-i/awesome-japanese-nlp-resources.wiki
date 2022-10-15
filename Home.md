@@ -12,3 +12,4 @@
 - [Hugging Face Models language=ja](https://huggingface.co/models?language=ja)
 - [Hugging Face Datasets language=ja](https://huggingface.co/datasets?language=language:ja&sort=downloads)
 - [huggingface datasetsで使える日本語データセットのまとめ](https://tech.yellowback.net/posts/datasets-japanese)
+- [Manga109 Annotations](http://www.manga109.org/en/annotations.html)
