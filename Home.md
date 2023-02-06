@@ -17,3 +17,4 @@
 
 # Multilingual NLP libraries for Japanese
 - [自然言語処理データ増強用ライブラリのnlpaug 日本語での利用方法](https://github.com/makcedward/nlpaug/blob/master/example/textual_language_augmenter.ipynb)
+- [LaBSE をファインチューニングした多言語単語アライナー](https://github.com/sufenlp/AccAlign)
