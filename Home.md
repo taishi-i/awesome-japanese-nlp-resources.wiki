@@ -20,3 +20,5 @@
 - [自然言語処理データ増強用ライブラリのnlpaug 日本語での利用方法](https://github.com/makcedward/nlpaug/blob/master/example/textual_language_augmenter.ipynb)
 - [LaBSE をファインチューニングした多言語単語アライナー](https://github.com/sufenlp/AccAlign)
 - [Stanford Alpaca: An Instruction-following LLaMA Model](https://github.com/JohnKeigo/stanford_alpaca/blob/main/seed_tasks_japanese.jsonl)
+- [DeepSpeed Chat: ChatGPTライクなモデルを簡単・高速・低コストに、あらゆるスケールで学習](https://github.com/microsoft/DeepSpeed/tree/master/blogs/deepspeed-chat/japanese)
+- [MATLABのためのトランスフォーマーモデル](https://github.com/matlab-deep-learning/transformer-models/blob/master/README_JP.md)
