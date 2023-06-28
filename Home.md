@@ -15,6 +15,8 @@
 - [Manga109 Annotations](http://www.manga109.org/en/annotations.html)
 - [深層学習による自然言語処理のコーパス まとめ](https://note.com/npaka/n/n25327b8b80ca)
 - [【保存版】オープンデータ・データセット100選 -膨大なデータを活用しよう！ - テキスト](https://ainow.ai/2020/03/02/183280/#i-5)
+- [日本語 LLM のためのデータセットメモ](https://zenn.dev/syoyo/scraps/d02671b9d0916f)
+- [文書検索の日本語データセットのメモ](https://zenn.dev/nak6/scraps/48acc7faf20056)
 
 # Multilingual NLP libraries for Japanese
 - [自然言語処理データ増強用ライブラリのnlpaug 日本語での利用方法](https://github.com/makcedward/nlpaug/blob/master/example/textual_language_augmenter.ipynb)
