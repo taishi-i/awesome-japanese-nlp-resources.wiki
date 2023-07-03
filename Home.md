@@ -17,6 +17,7 @@
 - [【保存版】オープンデータ・データセット100選 -膨大なデータを活用しよう！ - テキスト](https://ainow.ai/2020/03/02/183280/#i-5)
 - [日本語 LLM のためのデータセットメモ](https://zenn.dev/syoyo/scraps/d02671b9d0916f)
 - [文書検索の日本語データセットのメモ](https://zenn.dev/nak6/scraps/48acc7faf20056)
+- [LLMのJGLUEによる日本語タスクベンチマーク](https://wandb.ai/wandb/LLM_evaluation_Japan/reports/LLM-JGLUE---Vmlldzo0NTUzMDE2?accessToken=u1ttt89al8oo5p5j12eq3nldxh0378os9qjjh14ha1yg88nvs5irmuao044b6eqa)
 
 # Multilingual NLP libraries for Japanese
 - [自然言語処理データ増強用ライブラリのnlpaug 日本語での利用方法](https://github.com/makcedward/nlpaug/blob/master/example/textual_language_augmenter.ipynb)
