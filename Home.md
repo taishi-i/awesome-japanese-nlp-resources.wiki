@@ -19,6 +19,9 @@
 - [文書検索の日本語データセットのメモ](https://zenn.dev/nak6/scraps/48acc7faf20056)
 - [LLMのJGLUEによる日本語タスクベンチマーク](https://wandb.ai/wandb/LLM_evaluation_Japan/reports/LLM-JGLUE---Vmlldzo0NTUzMDE2?accessToken=u1ttt89al8oo5p5j12eq3nldxh0378os9qjjh14ha1yg88nvs5irmuao044b6eqa)
 
+## Datasets & Corpora
+- [LookQuiz 日本語4択クイズ・オープンデータセット](https://lookquiz.net/open-quiz-dataset/)
+
 # Multilingual NLP libraries for Japanese
 - [自然言語処理データ増強用ライブラリのnlpaug 日本語での利用方法](https://github.com/makcedward/nlpaug/blob/master/example/textual_language_augmenter.ipynb)
 - [LaBSE をファインチューニングした多言語単語アライナー](https://github.com/sufenlp/AccAlign)
